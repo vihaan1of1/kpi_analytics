@@ -1,0 +1,178 @@
+2026-06-29 23:45:17 | INFO     | __main__ | ==================================================
+2026-06-29 23:45:17 | INFO     | __main__ | Application started: KPI ANALYTICS APPLICATION
+2026-06-29 23:45:17 | INFO     | __main__ | ==================================================
+2026-06-29 23:45:17 | DEBUG    | analytics | Attempting to load dataset from: C:\Users\vihaa\OneDrive\Desktop\kpi_analytics\data\dataset.csv
+2026-06-29 23:45:17 | INFO     | analytics | Dataset loaded: 4199 rows × 30 columns
+2026-06-29 23:45:17 | DEBUG    | analytics | Dataset cleaned and ready.
+2026-06-29 23:45:17 | INFO     | utils | Dataset loaded successfully — 4,199 records ready.
+2026-06-29 23:45:37 | DEBUG    | utils | Menu choice entered: 'dir data'
+2026-06-29 23:45:37 | INFO     | __main__ | User menu choice: 'dir data'
+2026-06-29 23:45:37 | ERROR    | utils | Displayed error to user: Invalid choice 'dir data'. Please enter 1, 2, or 3.
+2026-06-29 23:45:37 | WARNING  | __main__ | Invalid menu choice entered: 'dir data'
+2026-06-29 23:45:59 | DEBUG    | utils | Menu choice entered: '1'
+2026-06-29 23:45:59 | INFO     | __main__ | User menu choice: '1'
+2026-06-29 23:45:59 | INFO     | __main__ | User selected: List Available KPI Names
+2026-06-29 23:46:05 | DEBUG    | utils | Autocomplete search term: ''
+2026-06-29 23:46:05 | DEBUG    | analytics | Found 157 unique KPI names.
+2026-06-29 23:46:05 | INFO     | utils | Displayed 157 KPI names to user.
+2026-06-29 23:46:08 | DEBUG    | utils | Menu choice entered: '2'
+2026-06-29 23:46:08 | INFO     | __main__ | User menu choice: '2'
+2026-06-29 23:46:08 | INFO     | __main__ | User selected: Query KPI Value
+2026-06-29 23:46:10 | DEBUG    | utils | Autocomplete search term: ''
+2026-06-29 23:46:11 | DEBUG    | utils | KPI name entered: ''
+2026-06-29 23:46:11 | ERROR    | utils | Displayed error to user: KPI Name cannot be empty.
+2026-06-29 23:46:11 | WARNING  | __main__ | User submitted empty KPI name.
+2026-06-29 23:46:12 | DEBUG    | utils | Menu choice entered: ''
+2026-06-29 23:46:12 | INFO     | __main__ | User menu choice: ''
+2026-06-29 23:46:12 | ERROR    | utils | Displayed error to user: Invalid choice ''. Please enter 1, 2, or 3.
+2026-06-29 23:46:12 | WARNING  | __main__ | Invalid menu choice entered: ''
+2026-06-29 23:46:13 | DEBUG    | utils | Menu choice entered: ''
+2026-06-29 23:46:13 | INFO     | __main__ | User menu choice: ''
+2026-06-29 23:46:13 | ERROR    | utils | Displayed error to user: Invalid choice ''. Please enter 1, 2, or 3.
+2026-06-29 23:46:13 | WARNING  | __main__ | Invalid menu choice entered: ''
+2026-06-29 23:46:13 | DEBUG    | utils | Menu choice entered: ''
+2026-06-29 23:46:13 | INFO     | __main__ | User menu choice: ''
+2026-06-29 23:46:13 | ERROR    | utils | Displayed error to user: Invalid choice ''. Please enter 1, 2, or 3.
+2026-06-29 23:46:13 | WARNING  | __main__ | Invalid menu choice entered: ''
+2026-06-29 23:46:13 | DEBUG    | utils | Menu choice entered: ''
+2026-06-29 23:46:13 | INFO     | __main__ | User menu choice: ''
+2026-06-29 23:46:13 | ERROR    | utils | Displayed error to user: Invalid choice ''. Please enter 1, 2, or 3.
+2026-06-29 23:46:13 | WARNING  | __main__ | Invalid menu choice entered: ''
+2026-06-29 23:46:15 | DEBUG    | utils | Menu choice entered: '3'
+2026-06-29 23:46:15 | INFO     | __main__ | User menu choice: '3'
+2026-06-29 23:46:15 | INFO     | __main__ | User selected Exit. Application shutting down.
+2026-06-29 23:49:48 | INFO     | __main__ | ==================================================
+2026-06-29 23:49:48 | INFO     | __main__ | Application started: KPI ANALYTICS APPLICATION
+2026-06-29 23:49:48 | INFO     | __main__ | ==================================================
+2026-06-29 23:49:48 | DEBUG    | analytics | Attempting to load dataset from: C:\Users\vihaa\OneDrive\Desktop\kpi_analytics\data\dataset.csv
+2026-06-29 23:49:48 | INFO     | analytics | Dataset loaded: 4199 rows × 30 columns
+2026-06-29 23:49:48 | DEBUG    | analytics | Dataset cleaned and ready.
+2026-06-29 23:49:48 | INFO     | utils | Dataset loaded successfully — 4,199 records ready.
+2026-06-29 23:49:58 | DEBUG    | utils | Menu choice entered: '2'
+2026-06-29 23:49:58 | INFO     | __main__ | User menu choice: '2'
+2026-06-29 23:49:58 | INFO     | __main__ | User selected: Query KPI Value
+2026-06-29 23:50:01 | DEBUG    | utils | Autocomplete search term: ''
+2026-06-29 23:50:04 | DEBUG    | utils | KPI name entered: 'vi'
+2026-06-29 23:50:12 | DEBUG    | utils | Technology entered: '2G'
+2026-06-29 23:50:16 | DEBUG    | utils | Circle entered: 'mum'
+2026-06-29 23:50:16 | INFO     | __main__ | Query inputs — KPI: 'vi' | Tech: '2G' | Circle: 'mum'
+2026-06-29 23:50:16 | INFO     | analytics | Query received — KPI: 'vi' | Tech: '2G' | Circle: 'mum'
+2026-06-29 23:50:16 | WARNING  | analytics | KPI not found: 'vi'
+2026-06-29 23:50:16 | ERROR    | utils | Displayed error to user: KPI not found. Please select a KPI from the available list.
+2026-06-29 23:50:29 | DEBUG    | utils | Menu choice entered: '2'
+2026-06-29 23:50:29 | INFO     | __main__ | User menu choice: '2'
+2026-06-29 23:50:29 | INFO     | __main__ | User selected: Query KPI Value
+2026-06-29 23:50:30 | DEBUG    | utils | Autocomplete search term: ''
+2026-06-29 23:50:31 | DEBUG    | utils | KPI name entered: ''
+2026-06-29 23:50:31 | ERROR    | utils | Displayed error to user: KPI Name cannot be empty.
+2026-06-29 23:50:31 | WARNING  | __main__ | User submitted empty KPI name.
+2026-06-29 23:50:32 | DEBUG    | utils | Menu choice entered: '3'
+2026-06-29 23:50:32 | INFO     | __main__ | User menu choice: '3'
+2026-06-29 23:50:32 | INFO     | __main__ | User selected Exit. Application shutting down.
+2026-06-29 23:50:46 | INFO     | __main__ | ==================================================
+2026-06-29 23:50:46 | INFO     | __main__ | Application started: KPI ANALYTICS APPLICATION
+2026-06-29 23:50:46 | INFO     | __main__ | ==================================================
+2026-06-29 23:50:46 | DEBUG    | analytics | Attempting to load dataset from: C:\Users\vihaa\OneDrive\Desktop\kpi_analytics\data\dataset.csv
+2026-06-29 23:50:46 | INFO     | analytics | Dataset loaded: 4199 rows × 30 columns
+2026-06-29 23:50:46 | DEBUG    | analytics | Dataset cleaned and ready.
+2026-06-29 23:50:46 | INFO     | utils | Dataset loaded successfully — 4,199 records ready.
+2026-06-29 23:50:49 | DEBUG    | utils | Menu choice entered: '3'
+2026-06-29 23:50:49 | INFO     | __main__ | User menu choice: '3'
+2026-06-29 23:50:49 | INFO     | __main__ | User selected Exit. Application shutting down.
+2026-06-29 23:53:24 | INFO     | __main__ | ==================================================
+2026-06-29 23:53:24 | INFO     | __main__ | Application started: KPI ANALYTICS APPLICATION
+2026-06-29 23:53:24 | INFO     | __main__ | ==================================================
+2026-06-29 23:53:24 | DEBUG    | analytics | Attempting to load dataset from: C:\Users\vihaa\OneDrive\Desktop\kpi_analytics\data\dataset.csv
+2026-06-29 23:53:24 | INFO     | analytics | Dataset loaded: 4199 rows × 30 columns
+2026-06-29 23:53:24 | DEBUG    | analytics | Dataset cleaned and ready.
+2026-06-29 23:53:24 | INFO     | utils | Dataset loaded successfully — 4,199 records ready.
+2026-06-29 23:53:25 | DEBUG    | utils | Menu choice entered: '1'
+2026-06-29 23:53:25 | INFO     | __main__ | User menu choice: '1'
+2026-06-29 23:53:25 | INFO     | __main__ | User selected: List Available KPI Names
+2026-06-29 23:53:50 | DEBUG    | utils | Autocomplete search term: 'vi'
+2026-06-29 23:53:50 | DEBUG    | analytics | Found 157 unique KPI names.
+2026-06-29 23:53:50 | DEBUG    | analytics | Autocomplete for 'vi': 38 match(es) found.
+2026-06-29 23:54:41 | DEBUG    | utils | Menu choice entered: '1'
+2026-06-29 23:54:41 | INFO     | __main__ | User menu choice: '1'
+2026-06-29 23:54:41 | INFO     | __main__ | User selected: List Available KPI Names
+2026-06-29 23:54:47 | DEBUG    | utils | Autocomplete search term: 'Total Voice Traffic'
+2026-06-29 23:54:47 | DEBUG    | analytics | Found 157 unique KPI names.
+2026-06-29 23:54:47 | DEBUG    | analytics | Autocomplete for 'Total Voice Traffic': 1 match(es) found.
+2026-06-29 23:55:00 | DEBUG    | utils | Menu choice entered: '1'
+2026-06-29 23:55:00 | INFO     | __main__ | User menu choice: '1'
+2026-06-29 23:55:00 | INFO     | __main__ | User selected: List Available KPI Names
+2026-06-29 23:55:03 | DEBUG    | utils | Autocomplete search term: 'Total'
+2026-06-29 23:55:03 | DEBUG    | analytics | Found 157 unique KPI names.
+2026-06-29 23:55:03 | DEBUG    | analytics | Autocomplete for 'Total': 4 match(es) found.
+2026-06-29 23:55:42 | DEBUG    | utils | Menu choice entered: '2'
+2026-06-29 23:55:42 | INFO     | __main__ | User menu choice: '2'
+2026-06-29 23:55:42 | INFO     | __main__ | User selected: Query KPI Value
+2026-06-29 23:56:10 | DEBUG    | utils | Autocomplete search term: 'Total Payload'
+2026-06-29 23:56:10 | DEBUG    | analytics | Found 157 unique KPI names.
+2026-06-29 23:56:10 | DEBUG    | analytics | Autocomplete for 'Total Payload': 1 match(es) found.
+2026-06-29 23:56:32 | DEBUG    | utils | KPI name entered: 'Total Voice  Traffic'
+2026-06-29 23:56:44 | DEBUG    | utils | Technology entered: '2G'
+2026-06-29 23:56:47 | DEBUG    | utils | Circle entered: 'MUM'
+2026-06-29 23:56:47 | INFO     | __main__ | Query inputs — KPI: 'Total Voice  Traffic' | Tech: '2G' | Circle: 'MUM'
+2026-06-29 23:56:47 | INFO     | analytics | Query received — KPI: 'Total Voice  Traffic' | Tech: '2G' | Circle: 'MUM'
+2026-06-29 23:56:47 | WARNING  | analytics | KPI not found: 'Total Voice  Traffic'
+2026-06-29 23:56:47 | ERROR    | utils | Displayed error to user: KPI not found. Please select a KPI from the available list.
+2026-06-29 23:57:53 | DEBUG    | utils | Menu choice entered: '2'
+2026-06-29 23:57:53 | INFO     | __main__ | User menu choice: '2'
+2026-06-29 23:57:53 | INFO     | __main__ | User selected: Query KPI Value
+2026-06-29 23:57:57 | DEBUG    | utils | Autocomplete search term: 'abcdef12345'
+2026-06-29 23:57:57 | DEBUG    | analytics | Found 157 unique KPI names.
+2026-06-29 23:57:57 | DEBUG    | analytics | Autocomplete for 'abcdef12345': 0 match(es) found.
+2026-06-29 23:58:33 | DEBUG    | utils | KPI name entered: 'total'
+2026-06-29 23:58:40 | DEBUG    | utils | Technology entered: '3G'
+2026-06-29 23:58:41 | DEBUG    | utils | Circle entered: ''
+2026-06-29 23:58:41 | ERROR    | utils | Displayed error to user: Circle cannot be empty.
+2026-06-29 23:58:41 | WARNING  | __main__ | User submitted empty circle.
+2026-06-29 23:58:43 | DEBUG    | utils | Menu choice entered: '3'
+2026-06-29 23:58:43 | INFO     | __main__ | User menu choice: '3'
+2026-06-29 23:58:43 | INFO     | __main__ | User selected Exit. Application shutting down.
+2026-06-29 23:59:31 | INFO     | analytics | Dataset loaded: 4199 rows × 30 columns
+2026-06-29 23:59:31 | INFO     | __main__ | Flask API: dataset loaded — 4199 rows.
+2026-06-29 23:59:31 | INFO     | __main__ | Starting Flask API on http://0.0.0.0:5000
+2026-06-29 23:59:31 | INFO     | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.231:5000
+2026-06-29 23:59:31 | INFO     | werkzeug | [33mPress CTRL+C to quit[0m
+2026-06-30 00:00:01 | INFO     | analytics | Dataset loaded: 4199 rows × 30 columns
+2026-06-30 00:00:01 | INFO     | __main__ | Flask API: dataset loaded — 4199 rows.
+2026-06-30 00:00:01 | INFO     | __main__ | Starting Flask API on http://0.0.0.0:5000
+2026-06-30 00:00:01 | INFO     | werkzeug | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.231:5000
+2026-06-30 00:00:01 | INFO     | werkzeug | [33mPress CTRL+C to quit[0m
+2026-06-30 00:05:45 | INFO     | __main__ | ==================================================
+2026-06-30 00:05:45 | INFO     | __main__ | Application started: KPI ANALYTICS APPLICATION
+2026-06-30 00:05:45 | INFO     | __main__ | ==================================================
+2026-06-30 00:05:45 | DEBUG    | analytics | Attempting to load dataset from: C:\Users\vihaa\OneDrive\Desktop\kpi_analytics\data\dataset.csv
+2026-06-30 00:05:45 | INFO     | analytics | Dataset loaded: 4199 rows × 30 columns
+2026-06-30 00:05:45 | DEBUG    | analytics | Dataset cleaned and ready.
+2026-06-30 00:05:45 | INFO     | utils | Dataset loaded successfully — 4,199 records ready.
+2026-06-30 00:05:48 | DEBUG    | utils | Menu choice entered: '2'
+2026-06-30 00:05:48 | INFO     | __main__ | User menu choice: '2'
+2026-06-30 00:05:48 | INFO     | __main__ | User selected: Query KPI Value
+2026-06-30 00:06:12 | DEBUG    | utils | Autocomplete search term: 'Total'
+2026-06-30 00:06:12 | DEBUG    | analytics | Found 157 unique KPI names.
+2026-06-30 00:06:12 | DEBUG    | analytics | Autocomplete for 'Total': 4 match(es) found.
+2026-06-30 00:06:22 | DEBUG    | utils | KPI name entered: 'Total Voice Traffic'
+2026-06-30 00:06:44 | DEBUG    | utils | Technology entered: '2G'
+2026-06-30 00:06:56 | DEBUG    | utils | Circle entered: 'APR'
+2026-06-30 00:06:56 | INFO     | __main__ | Query inputs — KPI: 'Total Voice Traffic' | Tech: '2G' | Circle: 'APR'
+2026-06-30 00:06:56 | INFO     | analytics | Query received — KPI: 'Total Voice Traffic' | Tech: '2G' | Circle: 'APR'
+2026-06-30 00:06:56 | INFO     | analytics | Query successful — KPI='Total Voice Traffic', Tech='2G', Circle='APR', 38 row(s) returned.
+2026-06-30 00:13:54 | DEBUG    | utils | Menu choice entered: '3'
+2026-06-30 00:13:54 | INFO     | __main__ | User menu choice: '3'
+2026-06-30 00:13:54 | INFO     | __main__ | User selected Exit. Application shutting down.
+2026-06-30 00:17:50 | INFO     | __main__ | ==================================================
+2026-06-30 00:17:50 | INFO     | __main__ | Application started: KPI ANALYTICS APPLICATION
+2026-06-30 00:17:50 | INFO     | __main__ | ==================================================
+2026-06-30 00:17:50 | DEBUG    | analytics | Attempting to load dataset from: C:\Users\vihaa\OneDrive\Desktop\kpi_analytics\data\dataset.csv
+2026-06-30 00:17:50 | INFO     | analytics | Dataset loaded: 4199 rows × 30 columns
+2026-06-30 00:17:50 | DEBUG    | analytics | Dataset cleaned and ready.
+2026-06-30 00:17:50 | INFO     | utils | Dataset loaded successfully — 4,199 records ready.

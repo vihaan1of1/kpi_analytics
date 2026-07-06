@@ -1,0 +1,19 @@
+# ============================================================
+# KPI Analytics Application — Python Dependencies
+# ============================================================
+# Install with:
+#   pip install -r requirements.txt
+#
+# Python version required: 3.10+
+# ============================================================
+
+# --- Core Data Processing ---
+pandas==2.3.2
+numpy==2.3.2
+
+# --- Web API (Bonus Flask feature) ---
+flask==3.0.3           # Lightweight REST API framework
+
+# --- Development & Testing ---
+pytest==8.2.2          # Unit testing framework
+pytest-cov==5.0.0      # Test coverage reporting

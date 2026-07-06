@@ -1,0 +1,74 @@
+# ============================================================
+# docker-compose.yml — KPI Analytics Application
+# ============================================================
+#
+# Services:
+#   cli   — Interactive CLI (run once, interactive terminal)
+#   api   — Flask REST API (long-running, port 5000)
+#
+# Usage:
+#   Start Flask API:
+#     docker-compose up api
+#
+#   Run CLI interactively:
+#     docker-compose run --rm cli
+#
+#   Start all services:
+#     docker-compose up
+#
+#   Stop all:
+#     docker-compose down
+# ============================================================
+
+version: "3.9"
+
+services:
+
+  # --------------------------------------------------------
+  # CLI Service — Interactive terminal application
+  # --------------------------------------------------------
+  cli:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: kpi-analytics:latest
+    container_name: kpi_analytics_cli
+    # stdin_open + tty allow interactive input in the terminal
+    stdin_open: true
+    tty: true
+    volumes:
+      # Mount logs directory so logs persist after container exits
+      - ./logs:/app/logs
+      # Mount data directory (allows dataset updates without rebuild)
+      - ./data:/app/data
+    command: python src/main.py
+
+  # --------------------------------------------------------
+  # Flask API Service — REST API on port 5000
+  # --------------------------------------------------------
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: kpi-analytics:latest
+    container_name: kpi_analytics_api
+    ports:
+      # Map host port 5000 → container port 5000
+      - "5000:5000"
+    volumes:
+      - ./logs:/app/logs
+      - ./data:/app/data
+    environment:
+      # Flask environment settings
+      - FLASK_ENV=production
+      - PYTHONUNBUFFERED=1
+    command: python app.py
+    # Restart policy for production stability
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c",
+             "import urllib.request; urllib.request.urlopen('http://localhost:5000/health')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
